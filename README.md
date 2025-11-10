@@ -56,3 +56,5 @@ Contributions are welcome!  Feel free to submit pull requests with bug fixes, ne
 ## License
 
 This project is licensed under the MIT License.
+
+Additional details added.
